@@ -6,7 +6,7 @@ Clip Library（Windows 向けゲームクリップ整理ツール）の配布用
 
 ## ダウンロード（無料・体験版）
 
-- インストーラ版: https://github.com/DeNgeki1020/clip-library-releases/releases/download/v0.1.0/Clip%20Library%20Setup%200.1.0.exe
+- インストーラ版: https://github.com/DeNgeki1020/clip-library-releases/releases/download/v0.1.0/Clip.Library.Setup.0.1.0.exe
 - ポータブル版（zip）: https://github.com/DeNgeki1020/clip-library-releases/releases/download/v0.1.0/ClipLibrary-portable-0.1.0.zip
 
 ## 体験版の制限
